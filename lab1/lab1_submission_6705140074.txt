@@ -1,0 +1,19 @@
+===BEGIN LAB1 SUBMISSION===
+student_id: 6705140074
+timestamp: 2026-09-03T05:39:14Z
+hostname: ubuntu
+---[user: getent passwd]---
+pim119:x:1001:1001::/home/pim119:/bin/sh
+---[group: getent group]---
+support:x:1001:
+---[user-in-group: id]---
+uid=1001(pim119) gid=1001(support) groups=1001(support)
+---[file stat: home file mode/owner]---
+/home/pim119/report_4502.txt mode=640 owner=pim119 group=support
+---[sshd effective config]---
+port 2535
+permitrootlogin no
+passwordauthentication no
+---[integrity]---
+sshd_sha256: c61a2701f6dc3757f50634649a240d3974e966958facdaab4925e9812a612a0e
+===END LAB1 SUBMISSION===
