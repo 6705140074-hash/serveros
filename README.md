@@ -1,4 +1,3 @@
-
 # Server Operating System — Individual Quizzes
 
 **Name:** Aye Than Tin  
@@ -23,10 +22,4 @@
 | DNS | DNS Flags Challenge (BIND9) | [View submission and screenshots](./dns_challenge/) |
 | Lab 11 | Cron and Task Automation | [View PDF](./Lab11_cron_6705140074.pdf) |
 | Lab 12 | Exploring systemd Services | [View PDF](./Lab12.pdf) |
-
-## Pending Submission
-
-| Quiz | Topic |
-| --- | --- |
-| Lab 13 | Firewall and Server Security |
-
+| Lab 13 | Firewall and Server Security | [View PDF](./Lab13_firewall_6705140074.pdf) |
