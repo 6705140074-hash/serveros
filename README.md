@@ -12,14 +12,16 @@
 | --- | --- | --- |
 | Lab 1 | Ubuntu Server Basics | [View submission](./lab1/) |
 | DHCP | DHCP Server Setup | [View submission](./dhcp/) |
-| Lab 5 | HTTP Web Proxy Server | [View PDF](./Lab05_Proxy_6705140074.pdf) |
+| Lab 5 | HTTP Web Proxy Server | [View submission](./Lab5/) |
 | DNS | DNS Flags Challenge (BIND9) | [View submission and screenshots](./dns_challenge/) |
-| Lab 11 | Cron and Task Automation | [View PDF](./Lab11_cron_6705140074.pdf) |
-| Lab 12 | Exploring systemd Services | [View PDF](./Lab12.pdf) |
-| Lab 13 | Firewall and Server Security | [View PDF](./Lab13_firewall_6705140074.pdf) |
+| Lab 11 | Cron and Task Automation | [View submission](./Lab11/) |
+| Lab 12 | Exploring systemd Services | [View submission](./Lab12/) |
+| Lab 13 | Firewall and Server Security | [View submission](./Lab13/) |
 
 ## Previously Submitted Handwritten Assignment
 
 | Assignment | Submission |
 | --- | --- |
 | NFS File Sharing Deployment | Previously submitted in handwritten form. No digital copy available. |
+
+
